@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 0 600 380" width="600" height="380">
+  <title>Step 3: remove an app's access from Linked apps</title>
+  <style>
+    text { font-family: Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #10141c; }
+    .muted { fill: #4a5568; }
+    .bold { font-weight: 700; }
+    .badge { fill: #ffffff; font-weight: 700; font-size: 14px; }
+  </style>
+  <defs>
+    <path id="arrow" d="M0 0h14m-6-6 6 6-6 6" fill="none" stroke="#4a5568" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+  <rect width="640" height="380" fill="#f6f7f9"/>
+  <text x="24" y="44" font-size="18" class="bold">Remove an app you no longer use</text>
+
+  <rect x="20" y="66" width="132" height="92" rx="12" fill="#fff" stroke="#dfe3ea"/>
+  <circle cx="44" cy="90" r="13" fill="#e6000c"/><text x="44" y="95" class="badge" text-anchor="middle">1</text>
+  <text x="34" y="126" font-size="14" class="bold">Open</text>
+  <text x="34" y="146" font-size="14" class="bold">Linked apps</text>
+  <use href="#arrow" x="156" y="112"/>
+
+  <rect x="174" y="66" width="132" height="92" rx="12" fill="#fff" stroke="#dfe3ea"/>
+  <circle cx="198" cy="90" r="13" fill="#e6000c"/><text x="198" y="95" class="badge" text-anchor="middle">2</text>
+  <text x="188" y="126" font-size="14" class="bold">Access to your</text>
+  <text x="188" y="146" font-size="14" class="bold">Google Account</text>
+  <use href="#arrow" x="310" y="112"/>
+
+  <rect x="328" y="66" width="132" height="92" rx="12" fill="#fff" stroke="#dfe3ea"/>
+  <circle cx="352" cy="90" r="13" fill="#e6000c"/><text x="352" y="95" class="badge" text-anchor="middle">3</text>
+  <text x="342" y="126" font-size="14" class="bold">Choose the app,</text>
+  <text x="342" y="146" font-size="14" class="bold">See details</text>
+  <use href="#arrow" x="464" y="112"/>
+
+  <rect x="482" y="66" width="138" height="92" rx="12" fill="#fff1f1" stroke="#e6000c" stroke-width="2.5"/>
+  <circle cx="506" cy="90" r="13" fill="#e6000c"/><text x="506" y="95" class="badge" text-anchor="middle">4</text>
+  <text x="496" y="126" font-size="14" class="bold">Remove access,</text>
+  <text x="496" y="146" font-size="14" class="bold">then Confirm</text>
+
+  <rect x="20" y="178" width="600" height="104" rx="12" fill="#fff" stroke="#dfe3ea"/>
+  <rect x="40" y="200" width="56" height="56" rx="14" fill="#b8f2f8"/>
+  <text x="68" y="235" font-size="18" class="bold" text-anchor="middle">PE</text>
+  <text x="114" y="220" font-size="16" class="bold">Photo Editor</text>
+  <text x="114" y="242" font-size="13" class="muted">Can see: Google Drive files, contacts</text>
+  <text x="114" y="262" font-size="13" class="muted">Last used: over a year ago</text>
+  <rect x="466" y="212" width="136" height="38" rx="19" fill="#c4000a"/>
+  <text x="534" y="236" font-size="14" text-anchor="middle" style="fill:#fff;font-weight:700">Remove access</text>
+
+  <text x="24" y="314" font-size="13" class="muted">Removing access stops new data sharing. It does not delete data the app already has:</text>
+  <text x="24" y="334" font-size="13" class="muted">ask the app's developer to delete it.</text>
+  <g transform="translate(510 367)" aria-label="StackOverNews">
+    <path d="M0 0l7-4 7 4-7 4zM0 6l7 4 7-4" fill="#e6000c"/>
+    <text x="20" y="7" font-size="12" font-weight="600" fill="#4a5568">StackOverNews</text>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+{
+  "name": "StackOverNews",
+  "short_name": "StackOverNews",
+  "description": "Plain-language tutorials on online security, AI tools, fact-checking and IT careers.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#e6000c",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

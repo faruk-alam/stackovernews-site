@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 0 600 380" width="600" height="380">
+  <title>Step 4: 2-Step Verification methods compared, strongest first</title>
+  <style>
+    text { font-family: Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #10141c; }
+    .muted { fill: #4a5568; }
+    .bold { font-weight: 700; }
+    .on { fill: #ffffff; font-weight: 700; font-size: 13px; }
+  </style>
+  <rect width="640" height="380" fill="#f6f7f9"/>
+  <text x="24" y="44" font-size="18" class="bold">2-Step Verification options, strongest first</text>
+
+  <rect x="20" y="62" width="600" height="230" rx="12" fill="#fff" stroke="#dfe3ea"/>
+  <text x="40" y="100" font-size="15" class="bold">Passkey</text>
+  <rect x="236" y="82" width="364" height="28" rx="14" fill="#15803d"/>
+  <text x="250" y="101" class="on">Strongest · resists phishing</text>
+
+  <text x="40" y="142" font-size="15" class="bold">Physical security key</text>
+  <rect x="236" y="124" width="364" height="28" rx="14" fill="#15803d"/>
+  <text x="250" y="143" class="on">Strongest · resists phishing</text>
+
+  <text x="40" y="184" font-size="15" class="bold">Google prompt</text>
+  <rect x="236" y="166" width="262" height="28" rx="14" fill="#0e7490"/>
+  <text x="250" y="185" class="on">Stronger than codes by text</text>
+
+  <text x="40" y="226" font-size="15" class="bold">Authenticator app</text>
+  <rect x="236" y="208" width="262" height="28" rx="14" fill="#0e7490"/>
+  <text x="250" y="227" class="on">Stronger than codes by text</text>
+
+  <text x="40" y="268" font-size="15" class="bold">Text message or call</text>
+  <rect x="236" y="250" width="150" height="28" rx="14" fill="#b45309"/>
+  <text x="250" y="269" class="on">Basic</text>
+  <text x="398" y="269" font-size="12" class="muted">Better than a password alone</text>
+
+  <rect x="20" y="304" width="600" height="40" rx="10" fill="#fff8e6" stroke="#f5b400"/>
+  <text x="38" y="329" font-size="14"><tspan class="bold">Backup codes:</tspan> print or save them offline for when your usual method is not available.</text>
+  <g transform="translate(510 367)" aria-label="StackOverNews">
+    <path d="M0 0l7-4 7 4-7 4zM0 6l7 4 7-4" fill="#e6000c"/>
+    <text x="20" y="7" font-size="12" font-weight="600" fill="#4a5568">StackOverNews</text>
+  </g>
+</svg>
